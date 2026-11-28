@@ -852,6 +852,147 @@ Mark any claim that needs a source with [CHECK FACT].`,
       },
     ],
   },
+  {
+    slug: "how-to-start-a-faceless-youtube-channel-with-ai-tools",
+    title: "How to Start a Faceless YouTube Channel with AI Tools",
+    metaTitle: "Start a Faceless YouTube Channel with AI",
+    description:
+      "A realistic beginner plan for a faceless YouTube channel: choosing a niche, scripting, voiceover, editing, thumbnails and what to check before you monetize.",
+    category: "YouTube",
+    date: "2026-11-26",
+    relatedTools: ["chatgpt", "elevenlabs", "capcut", "canva"],
+    intro:
+      "A faceless channel is a YouTube channel where you never show your face. The videos use voiceover, screen recordings, stock footage, slides or animation instead. AI tools can speed up each step, but they do not replace a clear idea and steady work. This guide gives you a realistic plan, from picking a niche to publishing your first video, without promising quick money. Results depend on your topic, your quality and time, and tool features change often.",
+    sections: [
+      {
+        heading: "Step 1: Pick a niche you can sustain",
+        paragraphs: [
+          "Choose a topic where you can make at least 20 video ideas without running dry. Good faceless niches are ones where the visuals are easy to find or make, such as tutorials, explainers, productivity tips, book summaries or tool reviews.",
+          "Check that real people search for the topic by looking at YouTube search suggestions and at what similar channels publish. Do not copy a channel. Find an angle they miss.",
+        ],
+      },
+      {
+        heading: "Step 2: Plan your first 10 videos",
+        paragraphs: [
+          "Write down 10 titles before you make anything. Mix easy beginner questions with a few specific topics. A short plan stops you from stopping after video three.",
+          "A chat assistant can help you brainstorm angles and titles. Treat its suggestions as a starting point and choose the ideas you can actually deliver well.",
+        ],
+      },
+      {
+        heading: "Step 3: Write the script",
+        paragraphs: [
+          "Write for the ear. Short sentences, one idea at a time, and a clear promise in the first 15 seconds. Use AI to draft and tidy, then rewrite in your own words and add real examples or tests.",
+          "Never publish facts you have not checked. AI can state wrong details with confidence, so verify names, dates and numbers yourself.",
+        ],
+      },
+      {
+        heading: "Step 4: Create the voiceover",
+        paragraphs: [
+          "If you do not want to record your own voice, an AI voiceover tool can read the script. Test one paragraph with several voices before you generate the whole video, and fix any wrong pronunciations. Read the plan terms for commercial use before you monetize.",
+          "Check YouTube's current rules on synthetic or altered content, and mention AI narration in the description if the rules or your own judgment call for it.",
+        ],
+      },
+      {
+        heading: "Step 5: Edit the video",
+        paragraphs: [
+          "Put the voiceover in a video editor, then add screen recordings, images or footage that match what is being said. Add simple captions, quiet background music and clean cuts. Beginners do better with a simple, consistent style than with heavy effects.",
+          "Use only visuals and music you have the right to use. Read the license for any stock footage, image or sound.",
+        ],
+      },
+      {
+        heading: "Step 6: Make a clear thumbnail",
+        paragraphs: [
+          "A thumbnail should be readable on a phone. Use a strong image, three to five large words at most and good contrast. Keep it honest and make sure it matches the video.",
+        ],
+      },
+      {
+        heading: "What to check before you monetize",
+        bullets: [
+          "YouTube's current eligibility rules for the Partner Program",
+          "Its policies on reused, repetitive or mass-produced content",
+          "Licenses for every image, clip and track you use",
+          "Voice and tool terms about commercial use",
+          "Any disclosure you need to make about AI-generated content",
+        ],
+        outro:
+          "Policies change, so read the current YouTube help pages instead of relying on old advice.",
+      },
+      {
+        heading: "Affiliate note",
+        paragraphs: [
+          "Some links on this site may be affiliate links, so we may earn a commission if you buy through them, at no extra cost to you. See our Affiliate Disclosure page for details.",
+        ],
+      },
+      {
+        heading: "Final thoughts",
+        paragraphs: [
+          "A faceless channel is still a real channel. It grows from useful videos, published consistently, that improve with feedback. Make your first video simple, publish it, look at what viewers watch and improve the next one.",
+          "Our free prompt generator can help you write better prompts for scripts and titles.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "chatgpt-prompts-for-writing-blog-posts-faster",
+    title: "20 ChatGPT Prompts for Writing Blog Posts Faster",
+    metaTitle: "20 ChatGPT Prompts for Blog Posts",
+    description:
+      "Twenty copy-and-paste prompts for planning, outlining, drafting and editing blog posts with ChatGPT, plus tips for keeping your posts accurate and original.",
+    category: "Blogging",
+    date: "2026-11-26",
+    relatedTools: ["chatgpt", "claude", "google-gemini"],
+    intro:
+      "Good prompts save time at every stage of blogging, from finding a topic to polishing the final draft. Below are 20 prompts you can copy, fill in the brackets and use with ChatGPT or a similar assistant. They work best when you add real details about your audience and your own experience. Always read and edit the output yourself, and check any fact before you publish.",
+    sections: [
+      {
+        heading: "How to use these prompts",
+        bullets: [
+          "Replace everything in [brackets] with your own details",
+          "Give the assistant your audience, tone and goal",
+          "Work one section at a time instead of asking for a whole article",
+          "Add your own examples, tests and opinions afterwards",
+          "Verify names, numbers and claims before you publish",
+        ],
+      },
+      {
+        heading: "Planning prompts (1 to 5)",
+        paragraphs: ["Use these to find and shape a topic."],
+        code:
+          "1. Give me 15 blog post ideas about [topic] for [audience]. Focus on questions beginners ask.\n2. List the questions people usually ask about [topic], grouped by search intent: learn, compare and buy.\n3. Suggest 10 title options for a post about [topic]. Keep each under 60 characters and avoid clickbait.\n4. What should a post about [topic] cover so it is more helpful than the usual articles? List gaps I could fill.\n5. Create a 4-week content plan for a blog about [niche], with one post per week and a short reason for each.",
+      },
+      {
+        heading: "Outline prompts (6 to 10)",
+        paragraphs: ["A strong outline prevents most quality problems later."],
+        code:
+          "6. Write a clear outline for a blog post titled [title] for [audience]. Include an intro promise, H2 sections and a short FAQ.\n7. Suggest the most logical order for these sections: [list of sections]. Explain why.\n8. For each section of this outline, list the key points and one example I should include: [paste outline].\n9. Suggest a simple comparison table I could add to a post about [topic].\n10. Write 5 FAQ questions and short answers for a post about [topic].",
+      },
+      {
+        heading: "Drafting prompts (11 to 15)",
+        paragraphs: ["Draft section by section, and keep your own voice."],
+        code:
+          "11. Write the introduction for a post titled [title]. Use plain language, a clear promise and no more than 120 words.\n12. Write the section [heading] using these points: [points]. Keep paragraphs short and the tone [tone].\n13. Explain [concept] to a complete beginner using one everyday analogy.\n14. Write a step-by-step guide for [task] with numbered steps and one tip per step.\n15. Write a short conclusion for this post that summarizes the key points and suggests one next step: [paste post].",
+      },
+      {
+        heading: "Editing prompts (16 to 20)",
+        paragraphs: ["Use these after you have written or rewritten a draft."],
+        code:
+          "16. Edit this paragraph for clarity and shorter sentences without changing its meaning: [paste text].\n17. Point out any sentences in this draft that are vague, repetitive or unsupported: [paste text].\n18. Suggest 5 meta descriptions under 155 characters for this post: [paste summary].\n19. Suggest internal link ideas based on these related posts: [list titles].\n20. Make a final checklist I can use to proofread this post for facts, links, tone and formatting.",
+      },
+      {
+        heading: "Keep your posts original and accurate",
+        paragraphs: [
+          "Assistants can produce fluent text that is wrong or generic. The posts that stand out include your own experience, screenshots, tests or opinions. Do not ask for invented statistics, quotes or sources, and check anything it offers against the original.",
+          "Search engines focus on helpful content, so write for the reader first and use the assistant to save time on structure and editing.",
+        ],
+      },
+      {
+        heading: "Final thoughts",
+        paragraphs: [
+          "Save the prompts you like in a document and adjust them for your blog. Over time you will build a small toolkit that makes each post faster. Our free prompt generator can create detailed prompts like these for other kinds of content too.",
+        ],
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug) {
