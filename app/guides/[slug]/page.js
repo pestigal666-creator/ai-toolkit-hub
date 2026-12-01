@@ -46,6 +46,15 @@ function Section({ section }) {
         </ul>
       ) : null}
       {section.outro ? <p>{section.outro}</p> : null}
+      {section.links ? (
+        <ul>
+          {section.links.map((item) => (
+            <li key={item.href}>
+              <Link href={item.href}>{item.label}</Link>
+            </li>
+          ))}
+        </ul>
+      ) : null}
     </section>
   );
 }
