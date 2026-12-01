@@ -66,6 +66,10 @@ export default function HomePage() {
               posts, Midjourney images and marketing copy. It runs in your browser, so nothing you type is sent to a
               server.
             </p>
+            <p className="mx-auto mt-3 max-w-2xl text-base leading-7 text-slate-400">
+              AI ToolKit Hub is a free AI toolkit for creators: a prompt generator, a hand-picked directory of AI tools
+              for video, voice, writing and design, and practical guides on AI YouTube scripts and SEO content.
+            </p>
           </div>
           <div className="mt-10">
             <PromptGenerator />
