@@ -5,13 +5,15 @@ import { ADSENSE, ADSTERRA } from "@/site.config";
 
 // Shows a real ad when site.config.js is set up, and a clearly labeled
 // placeholder box otherwise.
-// Variants: "header" (leaderboard), "inContent" (in-article), "sidebar" (tall).
+// Variants: "header" (leaderboard), "inContent" (in-article), "sidebar", "sidebarMid", "sidebarLong".
 // Priority for each box: Adsterra, then AdSense, then placeholder.
 
 const VARIANTS = {
   header: { label: "Header Banner", size: "728 x 90 (responsive)", box: "min-h-[90px]" },
   inContent: { label: "In-Content", size: "336 x 280 (responsive)", box: "min-h-[250px]" },
   sidebar: { label: "Sidebar", size: "300 x 600", box: "min-h-[250px] lg:min-h-[600px]" },
+  sidebarMid: { label: "Sidebar Small", size: "160 x 300", box: "min-h-[250px]" },
+  sidebarLong: { label: "Sidebar Tall", size: "160 x 600", box: "min-h-[250px] lg:min-h-[600px]" },
 };
 
 // Builds the small page that runs an Adsterra "Banner" unit inside an iframe.
