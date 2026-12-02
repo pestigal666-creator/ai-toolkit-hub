@@ -148,8 +148,9 @@ export default function GuidePage({ params }) {
           ) : null}
         </article>
 
-        <aside className="space-y-8 lg:sticky lg:top-24 lg:self-start">
+        <aside className="space-y-8">
           <AdSlot variant="sidebar" />
+          <AdSlot variant="sidebarMid" />
         </aside>
       </div>
 
