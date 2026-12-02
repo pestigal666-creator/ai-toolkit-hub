@@ -45,7 +45,7 @@ export default function GuidesPage() {
           <AdSlot variant="inContent" className="mt-10" />
         </div>
         <aside className="lg:sticky lg:top-24 lg:self-start">
-          <AdSlot variant="sidebar" />
+          <AdSlot variant="sidebarLong" />
         </aside>
       </div>
 
