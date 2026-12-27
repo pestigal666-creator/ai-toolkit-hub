@@ -96,6 +96,9 @@ export default function AdSlot({ variant = "inContent", className = "" }) {
     }
   }, [useAdsense]);
 
+  // Nothing configured for this box: show nothing instead of a placeholder.
+  if (!useAdsterra && !useAdsense) return null;
+
   let content;
   let showLabel = true;
 
