@@ -34,9 +34,37 @@ const STEPS = [
   },
 ];
 
+const TOPICS = [
+  { href: "/guides/how-to-use-ai-for-blog-writing-seo", label: "Using AI for blog writing and SEO" },
+  { href: "/guides/blog-seo-for-beginners-on-page-guide", label: "Blog SEO for beginners" },
+  { href: "/guides/how-to-write-viral-youtube-scripts-with-ai", label: "Writing YouTube scripts with AI" },
+  { href: "/guides/best-free-ai-voiceover-tools-for-youtube", label: "AI voiceover tools for YouTube" },
+  { href: "/guides/how-to-make-youtube-thumbnails-with-canva", label: "Making thumbnails with Canva" },
+  { href: "/guides/midjourney-prompts-for-beginners", label: "Midjourney prompts for beginners" },
+];
+
+const FAQ = [
+  {
+    q: "What is AI ToolKit Hub?",
+    a: "AI ToolKit Hub is a free website for creators. It combines a browser-based AI prompt generator, a directory of AI tools with honest reviews, and step-by-step guides.",
+  },
+  {
+    q: "Do I need an account to use the prompt generator?",
+    a: "No. The generator is free, needs no sign-up and runs in your browser, so the topic you type is not sent to our server.",
+  },
+  {
+    q: "How do you choose the tools in the directory?",
+    a: "We list tools that cover common creator jobs such as scripts, voiceovers, editing, images and design, and we describe their pros, cons and pricing notes. Plans change often, so always check the official site for current details.",
+  },
+  {
+    q: "Do you earn money from links?",
+    a: "Some links are affiliate links, and we may earn a commission at no extra cost to you. Our Affiliate Disclosure page explains how this works.",
+  },
+];
+
 export default function HomePage() {
   const featured = getFeaturedTools().map(toCardData);
-  const guides = getSortedGuides().slice(0, 3);
+  const guides = getSortedGuides().slice(0, 6);
 
   const appSchema = {
     "@context": "https://schema.org",
@@ -148,6 +176,54 @@ export default function HomePage() {
             <GuideCard key={guide.slug} guide={guide} />
           ))}
         </div>
+      </section>
+
+      <section className="border-t border-slate-800 bg-slate-900/40" aria-labelledby="about-heading">
+        <div className="mx-auto max-w-4xl px-4 py-14">
+          <h2 id="about-heading" className="text-3xl font-bold tracking-tight text-white">
+            What is AI ToolKit Hub?
+          </h2>
+          <p className="mt-4 leading-8 text-slate-300">
+            AI ToolKit Hub is a free AI toolkit for creators who make videos, blog posts, images and courses. Good
+            results from AI tools depend on clear instructions and the right tool for the job, so this site brings
+            three things together: a prompt generator that builds structured prompts, a directory that explains what
+            each tool is good for, and guides that show a full workflow from idea to finished work.
+          </p>
+          <p className="mt-4 leading-8 text-slate-300">
+            It is useful if you are a YouTuber planning scripts and voiceovers, a blogger learning SEO, a designer
+            experimenting with image prompts, or a student trying AI tools for the first time. Every guide is written
+            to be practical, with the limits of each method stated plainly. Features and prices of AI tools change
+            quickly, so we ask you to confirm details on the official sites before you buy.
+          </p>
+
+          <h3 className="mt-10 text-xl font-semibold text-white">Popular topics</h3>
+          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+            {TOPICS.map((topic) => (
+              <li key={topic.href}>
+                <Link
+                  href={topic.href}
+                  className="block rounded-lg border border-slate-800 bg-slate-900 px-4 py-3 text-sm font-medium text-slate-200 hover:border-slate-600 hover:text-white"
+                >
+                  {topic.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-4xl px-4 py-14" aria-labelledby="faq-heading">
+        <h2 id="faq-heading" className="text-3xl font-bold tracking-tight text-white">
+          Frequently asked questions
+        </h2>
+        <dl className="mt-6 space-y-6">
+          {FAQ.map((item) => (
+            <div key={item.q}>
+              <dt className="text-lg font-semibold text-white">{item.q}</dt>
+              <dd className="mt-2 leading-7 text-slate-300">{item.a}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <JsonLd data={appSchema} />
